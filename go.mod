@@ -31,7 +31,7 @@ go 1.27.4
 require (
 	github.com/go-filesystems/inflight v0.7.0
 	github.com/go-filesystems/interface v0.6.0
-	github.com/go-filesystems/osfs v0.4.0
+	github.com/go-filesystems/osfs v0.5.0
 )
 
-require golang.org/x/sys v0.49.0 // indirect
+require golang.org/x/sys v0.50.0 // indirect
